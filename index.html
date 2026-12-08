@@ -1,0 +1,1371 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>一杯茶里的东西方文化 | A Cup of Tea, Two Worlds</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --green: #263d30;
+  --deep-green: #192d23;
+  --gold: #b3945d;
+  --light-gold: #d7c49a;
+  --cream: #f4f0e5;
+  --paper: #fffdf7;
+  --text: #293b30;
+  --muted: #77786d;
+  --border: #ded5c2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: "Noto Serif SC", serif;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  height: 70px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(25,45,35,.97);
+  color: #f5f0e4;
+  border-bottom: 1px solid rgba(215,196,154,.3);
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+  letter-spacing: 1px;
+  color: var(--light-gold);
+}
+
+.nav-links {
+  display: flex;
+  gap: 27px;
+  align-items: center;
+  font-size: 13px;
+}
+
+.nav-links a {
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--light-gold);
+}
+
+.hero {
+  min-height: 590px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 80px 20px;
+  position: relative;
+  background:
+    linear-gradient(rgba(18,35,26,.60),rgba(18,35,26,.72)),
+    url("https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=1800&q=85")
+    center/cover no-repeat;
+}
+
+.hero-content {
+  max-width: 850px;
+}
+
+.eyebrow {
+  font-family: "Playfair Display", serif;
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+.hero .eyebrow {
+  color: #e3d2a9;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 65px);
+  font-weight: 500;
+  line-height: 1.35;
+  margin: 25px 0 12px;
+}
+
+.hero h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(20px, 3vw, 30px);
+  font-weight: 400;
+  letter-spacing: 3px;
+  color: #e5d6b5;
+}
+
+.hero p {
+  margin: 28px auto 35px;
+  line-height: 2;
+  font-size: 15px;
+  max-width: 650px;
+  color: #eee9dc;
+}
+
+.main-button {
+  display: inline-block;
+  padding: 13px 34px;
+  border: 1px solid var(--light-gold);
+  color: #f6edda;
+  letter-spacing: 2px;
+  transition: .3s;
+}
+
+.main-button:hover {
+  background: var(--gold);
+  color: var(--deep-green);
+}
+
+section {
+  scroll-margin-top: 80px;
+}
+
+.intro {
+  padding: 95px 10%;
+  text-align: center;
+  background: var(--paper);
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.section-title h2 {
+  font-size: 34px;
+  font-weight: 500;
+  margin: 13px 0;
+}
+
+.section-title p {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.9;
+}
+
+.intro-text {
+  max-width: 820px;
+  margin: auto;
+  font-size: 15px;
+  line-height: 2.3;
+  color: #62675e;
+}
+
+.intro-quote {
+  margin: 35px auto 0;
+  color: var(--gold);
+  font-family: "Playfair Display", serif;
+  font-size: 22px;
+  font-style: italic;
+}
+
+.hall {
+  padding: 90px 8%;
+}
+
+.hall.chinese {
+  background: #e9e5d8;
+}
+
+.hall.british {
+  background: #f5f0e5;
+}
+
+.hall-banner {
+  min-height: 250px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 50px;
+  color: white;
+  background-position: center;
+  background-size: cover;
+  position: relative;
+  overflow: hidden;
+}
+
+.hall-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(22,40,30,.55);
+}
+
+.hall-banner-content {
+  position: relative;
+  z-index: 1;
+  padding: 35px;
+}
+
+.hall-banner h2 {
+  font-size: 38px;
+  font-weight: 500;
+  margin: 12px 0;
+}
+
+.hall-banner p {
+  font-family: "Playfair Display", serif;
+  letter-spacing: 2px;
+  color: #e6d7b4;
+}
+
+.chinese-banner {
+  background-image:
+    url("https://images.unsplash.com/photo-1563911892437-1feda0179e1b?auto=format&fit=crop&w=1600&q=85");
+}
+
+.british-banner {
+  background-image:
+    url("https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1600&q=85");
+}
+
+.exhibit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  max-width: 1250px;
+  margin: auto;
+}
+
+.exhibit-card {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: transform .3s, box-shadow .3s;
+  overflow: hidden;
+}
+
+.exhibit-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 12px 30px rgba(48,55,39,.12);
+}
+
+.exhibit-visual {
+  height: 155px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ded8c7;
+  color: var(--green);
+  font-size: 48px;
+  position: relative;
+  overflow: hidden;
+}
+
+.exhibit-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s;
+}
+
+.exhibit-card:hover .exhibit-visual img {
+  transform: scale(1.06);
+}
+
+.exhibit-visual .number {
+  position: absolute;
+  left: 12px;
+  top: 12px;
+  font-family: "Playfair Display", serif;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: white;
+  background: rgba(28,45,34,.8);
+  padding: 5px 9px;
+}
+
+.exhibit-info {
+  padding: 20px;
+}
+
+.exhibit-info .english {
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  color: var(--gold);
+  margin-bottom: 8px;
+}
+
+.exhibit-info h3 {
+  font-size: 19px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.exhibit-info p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  min-height: 46px;
+}
+
+.view-more {
+  display: inline-block;
+  margin-top: 15px;
+  color: var(--gold);
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.comparison {
+  padding: 95px 8%;
+  background: var(--deep-green);
+  color: #f4f0e5;
+}
+
+.comparison .section-title p {
+  color: #c7c6b9;
+}
+
+.compare-grid {
+  max-width: 1050px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.compare-card {
+  padding: 30px;
+  border: 1px solid rgba(215,196,154,.35);
+  background: rgba(255,255,255,.035);
+}
+
+.compare-card h3 {
+  font-size: 21px;
+  font-weight: 500;
+  color: var(--light-gold);
+  margin-bottom: 20px;
+}
+
+.compare-card p {
+  color: #deded2;
+  font-size: 14px;
+  line-height: 2.1;
+}
+
+.compare-row {
+  max-width: 1050px;
+  margin: 25px auto 0;
+  display: grid;
+  grid-template-columns: 150px 1fr 1fr;
+  border-bottom: 1px solid rgba(215,196,154,.25);
+  padding: 18px 0;
+  gap: 20px;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.compare-row strong {
+  color: var(--light-gold);
+  font-weight: 500;
+}
+
+.tea-quiz {
+  padding: 90px 8%;
+  background: #eee9dc;
+  text-align: center;
+  color: #243b2d;
+}
+
+.quiz-heading {
+  max-width: 650px;
+  margin: 0 auto 40px;
+}
+
+.quiz-heading h2 {
+  font-size: 36px;
+  margin: 15px 0;
+  font-weight: 500;
+}
+
+.quiz-heading p {
+  line-height: 1.9;
+  color: #6d756b;
+  font-size: 14px;
+}
+
+.quiz-card {
+  max-width: 680px;
+  margin: auto;
+  padding: 35px;
+  background: #fffdf7;
+  border: 1px solid #d6c9a8;
+  border-radius: 5px;
+  text-align: left;
+  box-shadow: 0 8px 25px rgba(48,55,39,.05);
+}
+
+.quiz-progress {
+  display: flex;
+  justify-content: space-between;
+  color: #a1844f;
+  font-family: "Playfair Display", serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.quiz-bar {
+  height: 5px;
+  background: #e7e1d4;
+  margin: 15px 0 30px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+#quiz-bar-fill {
+  width: 20%;
+  height: 100%;
+  background: #a1844f;
+  transition: width .3s;
+}
+
+.quiz-card h3 {
+  font-size: 21px;
+  line-height: 1.7;
+  margin-bottom: 24px;
+  font-weight: 500;
+}
+
+.quiz-option {
+  display: block;
+  width: 100%;
+  padding: 14px 18px;
+  margin: 10px 0;
+  border: 1px solid #ded7c8;
+  border-radius: 4px;
+  background: transparent;
+  color: #344638;
+  text-align: left;
+  cursor: pointer;
+  font-size: 14px;
+  transition: .2s;
+}
+
+.quiz-option:hover:not(:disabled) {
+  background: #f0eee4;
+  border-color: #a1844f;
+}
+
+.quiz-option.correct {
+  background: #e3eee1;
+  border-color: #658568;
+  color: #34583a;
+}
+
+.quiz-option.wrong {
+  background: #f4e4df;
+  border-color: #b87969;
+  color: #884c40;
+}
+
+.quiz-option:disabled {
+  cursor: default;
+  opacity: 1;
+}
+
+#quiz-feedback {
+  min-height: 55px;
+  margin: 18px 0;
+  line-height: 1.8;
+  color: #6d756b;
+  font-size: 13px;
+}
+
+.quiz-action {
+  padding: 12px 28px;
+  background: #304b38;
+  color: #fffdf7;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: .3s;
+}
+
+.quiz-action:hover:not(:disabled) {
+  background: #49634e;
+}
+
+.quiz-action:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
+
+#quiz-result {
+  display: none;
+  max-width: 680px;
+  margin: 25px auto 0;
+  padding: 40px 30px;
+  background: #fffdf7;
+  border: 1px solid #d6c9a8;
+}
+
+#quiz-result h3 {
+  font-size: 28px;
+  font-weight: 500;
+  margin-bottom: 15px;
+}
+
+#quiz-result p {
+  line-height: 1.9;
+  color: #6d756b;
+  margin-bottom: 10px;
+}
+
+#quiz-final-score {
+  font-size: 22px;
+  color: #a1844f !important;
+}
+
+footer {
+  background: #192d23;
+  color: #e9e3d5;
+  padding: 55px 8% 30px;
+  text-align: center;
+}
+
+footer h2 {
+  font-family: "Playfair Display", serif;
+  font-weight: 400;
+  font-size: 25px;
+  color: var(--light-gold);
+  margin-bottom: 15px;
+}
+
+footer p {
+  font-size: 13px;
+  line-height: 2;
+  color: #c4c4b8;
+}
+
+.footer-line {
+  width: 55px;
+  height: 1px;
+  background: var(--gold);
+  margin: 25px auto;
+}
+
+.footer-copy {
+  font-family: "Playfair Display", serif;
+  font-size: 12px;
+  letter-spacing: 1px;
+  color: #a7a99d;
+}
+
+/* 展品详情弹窗 */
+
+.modal {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  background: rgba(13,25,18,.78);
+  padding: 25px;
+  overflow-y: auto;
+  align-items: center;
+  justify-content: center;
+}
+
+.modal.show {
+  display: flex;
+}
+
+.modal-content {
+  width: 100%;
+  max-width: 760px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: var(--paper);
+  padding: 42px;
+  position: relative;
+  animation: modalIn .25s ease;
+}
+
+@keyframes modalIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.modal-close {
+  position: absolute;
+  right: 20px;
+  top: 15px;
+  border: none;
+  background: none;
+  color: #5b655a;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.modal-english {
+  font-family: "Playfair Display", serif;
+  color: var(--gold);
+  letter-spacing: 2px;
+  font-size: 13px;
+}
+
+.modal-content h2 {
+  font-size: 29px;
+  font-weight: 500;
+  margin: 12px 0 25px;
+}
+
+.modal-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  margin-bottom: 25px;
+  background: #e5dfd1;
+}
+
+.modal-section {
+  margin: 22px 0;
+}
+
+.modal-section h3 {
+  font-size: 17px;
+  color: var(--green);
+  font-weight: 600;
+  margin-bottom: 10px;
+  padding-left: 12px;
+  border-left: 3px solid var(--gold);
+}
+
+.modal-section p {
+  font-size: 14px;
+  line-height: 2.1;
+  color: #62675e;
+}
+
+.modal-fact {
+  background: #f0ede3;
+  padding: 18px;
+  font-size: 13px;
+  line-height: 1.9;
+  color: #64675c;
+}
+
+@media (max-width: 950px) {
+  .exhibit-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .logo {
+    font-size: 15px;
+  }
+
+  .nav-links {
+    gap: 12px;
+    font-size: 11px;
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+
+  .intro,
+  .hall,
+  .comparison,
+  .tea-quiz {
+    padding: 65px 5%;
+  }
+
+  .section-title h2 {
+    font-size: 27px;
+  }
+
+  .hall-banner h2 {
+    font-size: 29px;
+  }
+
+  .exhibit-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .exhibit-visual {
+    height: 120px;
+  }
+
+  .exhibit-info {
+    padding: 13px;
+  }
+
+  .exhibit-info h3 {
+    font-size: 16px;
+  }
+
+  .exhibit-info p {
+    font-size: 12px;
+  }
+
+  .compare-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-row {
+    grid-template-columns: 85px 1fr 1fr;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .quiz-card {
+    padding: 22px;
+  }
+
+  .modal-content {
+    padding: 30px 22px;
+  }
+
+  .modal-content h2 {
+    font-size: 24px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar">
+  <div class="logo">A CUP OF TEA</div>
+  <div class="nav-links">
+    <a href="#intro">展览介绍</a>
+    <a href="#china">东方展厅</a>
+    <a href="#britain">英伦展厅</a>
+    <a href="#comparison">文化对比</a>
+    <a href="#tea-quiz">知识测试</a>
+  </div>
+</nav>
+
+<!-- 首页 -->
+<header class="hero">
+  <div class="hero-content">
+    <span class="eyebrow">A CULTURAL JOURNEY THROUGH TEA</span>
+    <h1>一杯茶里的东西方文化</h1>
+    <h2>A Cup of Tea, Two Worlds</h2>
+    <p>
+      从中国茶席到英国下午茶，从一片茶叶出发，
+      探索不同文化如何赋予茶独特的意义。
+      让我们走进这座小型茶文化博物馆，
+      感受一杯茶背后的历史、艺术与生活方式。
+    </p>
+    <a href="#intro" class="main-button">开启参观之旅</a>
+  </div>
+</header>
+
+<!-- 展览介绍 -->
+<section class="intro" id="intro">
+  <div class="section-title">
+    <span class="eyebrow">ABOUT THE EXHIBITION</span>
+    <h2>关于这场展览</h2>
+    <p>About This Exhibition</p>
+  </div>
+
+  <div class="intro-text">
+    茶不仅是一种饮品，也是一种文化的载体。
+    在中国，茶与礼仪、哲学、自然审美和日常生活紧密相连；
+    在英国，茶逐渐融入社交活动与家庭生活，
+    并发展出独具特色的下午茶文化。
+    <br><br>
+    本次展览以中国与英国的茶文化为线索，
+    通过茶具、茶叶、书籍和点心等展品，
+    带领参观者了解两种文化中的茶。
+    点击展品卡片，即可阅读更详细的介绍。
+  </div>
+
+  <div class="intro-quote">
+    "Tea is a journey through culture."
+  </div>
+</section>
+
+<!-- 东方展厅 -->
+<section class="hall chinese" id="china">
+  <div class="section-title">
+    <span class="eyebrow">THE EASTERN TEA ROOM</span>
+    <h2>东方展厅 · 中国茶文化</h2>
+    <p>Elegance, Nature and Harmony</p>
+  </div>
+
+  <div class="hall-banner chinese-banner">
+    <div class="hall-banner-content">
+      <span class="eyebrow">CHINESE TEA CULTURE</span>
+      <h2>茶以载道，器以传情</h2>
+      <p>A TRADITION OF ELEGANCE AND HARMONY</p>
+    </div>
+  </div>
+
+  <div class="exhibit-grid" id="china-exhibits"></div>
+</section>
+
+<!-- 英伦展厅 -->
+<section class="hall british" id="britain">
+  <div class="section-title">
+    <span class="eyebrow">THE BRITISH TEA ROOM</span>
+    <h2>英伦展厅 · 英国茶文化</h2>
+    <p>Afternoon Tea and Social Life</p>
+  </div>
+
+  <div class="hall-banner british-banner">
+    <div class="hall-banner-content">
+      <span class="eyebrow">BRITISH TEA CULTURE</span>
+      <h2>一杯红茶，一段悠闲时光</h2>
+      <p>AN AFTERNOON OF TEA AND CONVERSATION</p>
+    </div>
+  </div>
+
+  <div class="exhibit-grid" id="britain-exhibits"></div>
+</section>
+
+<!-- 文化对比 -->
+<section class="comparison" id="comparison">
+  <div class="section-title">
+    <span class="eyebrow">EAST MEETS WEST</span>
+    <h2>东西方茶文化对比</h2>
+    <p>Two Traditions, One Cup of Tea</p>
+  </div>
+
+  <div class="compare-grid">
+    <div class="compare-card">
+      <h3>中国茶文化 · Chinese Tea Culture</h3>
+      <p>
+        中国茶文化强调人与自然的和谐，
+        注重茶叶本身的香气、滋味与冲泡过程。
+        茶常常与修身养性、待客礼仪和传统审美联系在一起。
+        从茶具的选择到泡茶的步骤，都体现出对细节的重视。
+      </p>
+    </div>
+
+    <div class="compare-card">
+      <h3>英国茶文化 · British Tea Culture</h3>
+      <p>
+        英国茶文化与社交生活密切相关。
+        下午茶通常包含茶饮、司康和甜点，
+        人们借此休息、交谈和分享生活。
+        茶逐渐成为英国日常生活与文化认同的一部分。
+      </p>
+    </div>
+  </div>
+
+  <div class="compare-row">
+    <strong>饮茶方式</strong>
+    <span>注重茶叶、冲泡过程与茶汤本身。</span>
+    <span>常以红茶搭配牛奶、糖或点心。</span>
+  </div>
+
+  <div class="compare-row">
+    <strong>文化内涵</strong>
+    <span>体现自然、礼仪、修身与传统审美。</span>
+    <span>体现社交、休闲与生活仪式感。</span>
+  </div>
+
+  <div class="compare-row">
+    <strong>典型场景</strong>
+    <span>茶席、待客、日常品茗。</span>
+    <span>下午茶、家庭聚会、朋友交谈。</span>
+  </div>
+
+  <div class="compare-row">
+    <strong>代表器具</strong>
+    <span>盖碗、紫砂壶、茶杯。</span>
+    <span>英式茶壶、茶杯、三层点心架。</span>
+  </div>
+
+  <div class="compare-row">
+    <strong>共同之处</strong>
+    <span>茶都是生活的一部分，也是人与人交流的媒介。</span>
+    <span>茶都承载着历史记忆与文化情感。</span>
+  </div>
+</section>
+
+<!-- 新增：茶文化小测验 -->
+<section class="tea-quiz" id="tea-quiz">
+  <div class="quiz-heading">
+    <span class="eyebrow">TEST YOUR KNOWLEDGE</span>
+    <h2>茶文化小测验</h2>
+    <p>
+      你了解茶的东西方故事了吗？
+      完成下面的小测验，检验一下你的参观收获吧！
+    </p>
+  </div>
+
+  <div class="quiz-card">
+    <div class="quiz-progress">
+      <span id="quiz-number">QUESTION 1 / 5</span>
+      <span id="quiz-score">SCORE: 0</span>
+    </div>
+
+    <div class="quiz-bar">
+      <div id="quiz-bar-fill"></div>
+    </div>
+
+    <h3 id="quiz-question"></h3>
+    <div id="quiz-options"></div>
+    <div id="quiz-feedback" aria-live="polite"></div>
+
+    <button class="quiz-action" id="quiz-next"
+      onclick="nextTeaQuestion()" disabled>
+      下一题 →
+    </button>
+  </div>
+
+  <div id="quiz-result">
+    <span class="eyebrow">YOUR RESULT</span>
+    <h3>测验完成！</h3>
+    <p id="quiz-final-score"></p>
+    <p id="quiz-comment"></p>
+    <button class="quiz-action" onclick="restartTeaQuiz()">
+      再试一次
+    </button>
+  </div>
+</section>
+
+<!-- 页脚 -->
+<footer>
+  <h2>A Cup of Tea, Two Worlds</h2>
+  <p>一杯茶，连接两种文化；一段历史，承载不同的生活方式。</p>
+  <div class="footer-line"></div>
+  <p>参考资料</p>
+  <p>
+    National Trust · The History of Tea<br>
+    Victoria and Albert Museum · Teapot Design Through Time<br>
+    Historic England · The History of Afternoon Tea<br>
+    Wikimedia Commons · Tea Culture Images
+  </p>
+  <div class="footer-line"></div>
+  <div class="footer-copy">
+    A CULTURAL EXHIBITION ABOUT EAST AND WEST
+  </div>
+</footer>
+
+<!-- 展品详情弹窗 -->
+<div class="modal" id="exhibit-modal" onclick="closeModalOutside(event)">
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()" aria-label="关闭">×</button>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<script>
+/* =========================
+   展品数据
+========================= */
+
+const exhibits = [
+  {
+    id: 1,
+    hall: "china",
+    english: "GAIWAN",
+    name: "盖碗",
+    short: "中国传统茶具，以盖、碗、托三部分组成。",
+    image: "https://images.unsplash.com/photo-1571934811356-5cc061b6821f?auto=format&fit=crop&w=900&q=85",
+    history: "盖碗是中国传统茶具之一，常见于明清以来的饮茶生活。它由碗、盖和托组成，既可以用来泡茶，也可以直接饮用。盖碗在不同地区和茶事场合中都有广泛使用。",
+    meaning: "盖碗体现了中国茶文化中对器物功能与审美的结合。盖、碗、托各有用途，既方便冲泡，也体现了传统器具设计中的协调与平衡。使用盖碗品茶，也常常让饮茶过程更有仪式感。",
+    fact: "盖碗的三个部分分别有不同作用：碗用于盛茶，盖用于过滤茶叶和保温，托则方便端取，也能避免烫手。"
+  },
+  {
+    id: 2,
+    hall: "china",
+    english: "YIXING TEAPOT",
+    name: "紫砂壶",
+    short: "以宜兴紫砂陶土制作，是中国茶具中的经典器物。",
+    image: "https://images.unsplash.com/photo-1594631252845-29fc4cc8cde9?auto=format&fit=crop&w=900&q=85",
+    history: "紫砂壶主要产自江苏宜兴。明代以来，宜兴紫砂制壶技艺逐渐发展，制作工艺和造型不断丰富。紫砂壶既是实用茶具，也是中国传统工艺美术的重要代表。",
+    meaning: "紫砂壶体现了中国传统工艺对材料、造型和实用性的重视。不同造型的紫砂壶具有不同的审美特点，制作者也常通过壶身、壶嘴和壶把的设计展现个人风格。",
+    fact: "紫砂壶常见的泥料包括紫泥、朱泥和段泥。不同泥料在颜色、质感和烧制效果上有所不同。"
+  },
+  {
+    id: 3,
+    hall: "china",
+    english: "WEST LAKE LONGJING",
+    name: "西湖龙井",
+    short: "中国著名绿茶，以清香和鲜爽滋味闻名。",
+    image: "https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=900&q=85",
+    history: "西湖龙井产自浙江杭州西湖周边地区，是中国具有代表性的绿茶之一。其历史悠久，长期受到文人、茶客和饮茶爱好者的喜爱，也成为杭州地域文化的重要象征。",
+    meaning: "龙井茶体现了中国茶文化对自然风味的追求。品饮龙井时，人们常关注茶叶的外形、香气、汤色和滋味，体现出细致品茶的传统。",
+    fact: "龙井茶属于绿茶，制作过程中通常经过杀青、揉捻和干燥等工序。"
+  },
+  {
+    id: 4,
+    hall: "china",
+    english: "THE CLASSIC OF TEA",
+    name: "《茶经》",
+    short: "唐代陆羽所著，被视为中国茶学的重要典籍。",
+    image: "https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=85",
+    history: "《茶经》由唐代陆羽编写，是中国现存较早、较为系统的茶学专著。全书从茶的起源、茶具、采制、煮饮到茶事文化等方面进行了介绍，对后世茶文化的发展产生了重要影响。",
+    meaning: "《茶经》不仅记录了饮茶方法，也反映了唐代社会对茶的认识。陆羽将茶从日常饮品提升为值得研究和品味的文化对象，因此被后世尊称为“茶圣”。",
+    fact: "《茶经》共分上、中、下三卷，内容涉及茶的多个方面，是研究中国古代茶文化的重要文献。"
+  },
+  {
+    id: 5,
+    hall: "britain",
+    english: "BRITISH TEAPOT",
+    name: "英式茶壶",
+    short: "英国饮茶生活中的代表器具，常用于冲泡和分享红茶。",
+    image: "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=900&q=85",
+    history: "茶在17世纪传入英国后逐渐流行。随着饮茶习惯的发展，茶壶成为英国家庭和社交场合中常见的器具。不同年代的英式茶壶在材料、装饰和造型上都有变化。",
+    meaning: "英式茶壶不仅用于泡茶，也与家庭待客和社交礼仪有关。人们围坐在一起，由茶壶向茶杯中倒茶，饮茶因此成为一种分享和交流的活动。",
+    fact: "英国茶壶曾使用银器、陶器和瓷器等不同材料制作，装饰风格也受到不同时代艺术潮流的影响。"
+  },
+  {
+    id: 6,
+    hall: "britain",
+    english: "ENGLISH BREAKFAST TEA",
+    name: "英式早餐茶",
+    short: "以浓郁口感著称，常搭配牛奶饮用。",
+    image: "https://images.unsplash.com/photo-1544787219-7f47ccb76574?auto=format&fit=crop&w=900&q=85",
+    history: "英式早餐茶是一种常见的拼配红茶，通常由不同产地的红茶混合而成。它逐渐成为英国日常饮茶习惯中的代表性茶类，尤其常出现在早餐时段。",
+    meaning: "早餐茶体现了茶在英国日常生活中的普及。与中国传统品茶方式相比，英国人常将红茶与牛奶或糖搭配，形成了具有地方特色的饮茶习惯。",
+    fact: "英式早餐茶通常具有较浓郁的味道，适合搭配牛奶，也常与面包、吐司等早餐食品一起食用。"
+  },
+  {
+    id: 7,
+    hall: "britain",
+    english: "SCONES",
+    name: "司康",
+    short: "英式下午茶中常见的烘焙点心。",
+    image: "https://images.unsplash.com/photo-1566378246598-5b11a0d486cc?auto=format&fit=crop&w=900&q=85",
+    history: "司康是一种常见于英国下午茶的烘焙食品。它通常呈圆形或其他简洁造型，口感松软，既可以搭配甜味配料，也可以作为日常点心。",
+    meaning: "司康与英国下午茶联系紧密。它让下午茶不只是饮用茶水，也成为包含食物、交流和休闲的完整生活体验。",
+    fact: "英式下午茶中的司康常搭配凝脂奶油和果酱。不同地区和家庭也会有各自偏好的搭配方式。"
+  },
+  {
+    id: 8,
+    hall: "britain",
+    english: "THREE-TIER CAKE STAND",
+    name: "三层点心架",
+    short: "英国下午茶中用于摆放不同点心的经典器具。",
+    image: "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?auto=format&fit=crop&w=900&q=85",
+    history: "三层点心架逐渐成为英国下午茶场景中常见的器具。它通常由多个层盘组成，可以同时摆放三明治、司康和各类甜点，使下午茶的呈现更有层次感。",
+    meaning: "三层点心架体现了英国下午茶对摆盘和社交体验的重视。不同种类的食物被分层呈现，使饮茶过程兼具视觉美感和用餐仪式感。",
+    fact: "三层点心架常见的摆放方式是将咸味三明治、司康和甜点分别放在不同层，但具体顺序也会因场合而变化。"
+  }
+];
+
+/* =========================
+   展品卡片生成
+========================= */
+
+function renderExhibits() {
+  const chinaBox = document.getElementById("china-exhibits");
+  const britainBox = document.getElementById("britain-exhibits");
+
+  exhibits.forEach(item => {
+    const card = document.createElement("article");
+    card.className = "exhibit-card";
+    card.tabIndex = 0;
+    card.setAttribute("role", "button");
+    card.setAttribute("aria-label", `查看${item.name}的介绍`);
+
+    card.innerHTML = `
+      <div class="exhibit-visual">
+        <img src="${item.image}" alt="${item.name}"
+             loading="lazy"
+             onerror="this.style.display='none'">
+        <span class="number">NO. 0${item.id}</span>
+      </div>
+      <div class="exhibit-info">
+        <div class="english">${item.english}</div>
+        <h3>${item.name}</h3>
+        <p>${item.short}</p>
+        <span class="view-more">查看展品介绍 →</span>
+      </div>
+    `;
+
+    card.addEventListener("click", () => openModal(item));
+    card.addEventListener("keydown", event => {
+      if (event.key === "Enter" || event.key === " ") {
+        event.preventDefault();
+        openModal(item);
+      }
+    });
+
+    if (item.hall === "china") {
+      chinaBox.appendChild(card);
+    } else {
+      britainBox.appendChild(card);
+    }
+  });
+}
+
+/* =========================
+   展品详情弹窗
+========================= */
+
+function openModal(item) {
+  const modal = document.getElementById("exhibit-modal");
+  const body = document.getElementById("modal-body");
+
+  body.innerHTML = `
+    <div class="modal-english">${item.english}</div>
+    <h2>${item.name}</h2>
+    <img class="modal-image"
+         src="${item.image}"
+         alt="${item.name}"
+         onerror="this.style.display='none'">
+
+    <div class="modal-section">
+      <h3>展品介绍 · Introduction</h3>
+      <p>${item.short}</p>
+    </div>
+
+    <div class="modal-section">
+      <h3>历史背景 · Historical Background</h3>
+      <p>${item.history}</p>
+    </div>
+
+    <div class="modal-section">
+      <h3>文化意义 · Cultural Significance</h3>
+      <p>${item.meaning}</p>
+    </div>
+
+    <div class="modal-section">
+      <h3>展品小知识 · Did You Know?</h3>
+      <div class="modal-fact">${item.fact}</div>
+    </div>
+  `;
+
+  modal.classList.add("show");
+  document.body.style.overflow = "hidden";
+}
+
+function closeModal() {
+  document.getElementById("exhibit-modal").classList.remove("show");
+  document.body.style.overflow = "";
+}
+
+function closeModalOutside(event) {
+  if (event.target.id === "exhibit-modal") {
+    closeModal();
+  }
+}
+
+document.addEventListener("keydown", event => {
+  if (event.key === "Escape") {
+    closeModal();
+  }
+});
+
+/* =========================
+   茶文化小测验
+========================= */
+
+const teaQuestions = [
+  {
+    question: "茶最早起源于哪个国家？",
+    options: ["英国", "中国", "日本", "印度"],
+    answer: 1,
+    explanation: "中国是茶的故乡，饮茶文化在中国有着悠久的历史。"
+  },
+  {
+    question: "传统盖碗通常由哪几个部分组成？",
+    options: [
+      "壶、杯、托",
+      "盖、碗、托",
+      "杯、盘、勺",
+      "碟、壶、盖"
+    ],
+    answer: 1,
+    explanation: "盖碗由盖、碗和托组成，是中国传统茶具的代表之一。"
+  },
+  {
+    question: "《茶经》的作者是谁？",
+    options: ["苏轼", "李白", "陆羽", "杜甫"],
+    answer: 2,
+    explanation: "陆羽被后世称为“茶圣”，《茶经》是中国重要的茶学典籍。"
+  },
+  {
+    question: "英国下午茶文化通常与什么活动有关？",
+    options: ["早餐", "午餐", "下午茶点和社交", "正式晚餐"],
+    answer: 2,
+    explanation: "下午茶逐渐成为英国社交生活的一部分，常搭配茶、司康和甜点。"
+  },
+  {
+    question: "英国传统下午茶中，司康（Scones）通常搭配什么？",
+    options: [
+      "奶油和果酱",
+      "酱油和醋",
+      "米饭和汤",
+      "巧克力酱和辣椒"
+    ],
+    answer: 0,
+    explanation: "司康通常搭配凝脂奶油和果酱，是英式下午茶的经典点心。"
+  }
+];
+
+let teaQuestionIndex = 0;
+let teaScore = 0;
+let teaAnswered = false;
+
+function renderTeaQuestion() {
+  const q = teaQuestions[teaQuestionIndex];
+
+  document.getElementById("quiz-number").textContent =
+    `QUESTION ${teaQuestionIndex + 1} / ${teaQuestions.length}`;
+
+  document.getElementById("quiz-score").textContent =
+    `SCORE: ${teaScore}`;
+
+  document.getElementById("quiz-bar-fill").style.width =
+    `${(teaQuestionIndex + 1) / teaQuestions.length * 100}%`;
+
+  document.getElementById("quiz-question").textContent = q.question;
+
+  document.getElementById("quiz-feedback").textContent = "";
+  document.getElementById("quiz-next").disabled = true;
+  document.getElementById("quiz-next").textContent = "下一题 →";
+
+  const optionsBox = document.getElementById("quiz-options");
+  optionsBox.innerHTML = "";
+
+  q.options.forEach((option, index) => {
+    const btn = document.createElement("button");
+    btn.className = "quiz-option";
+    btn.textContent = option;
+    btn.type = "button";
+    btn.addEventListener("click", () => answerTeaQuestion(index));
+    optionsBox.appendChild(btn);
+  });
+
+  teaAnswered = false;
+}
+
+function answerTeaQuestion(index) {
+  if (teaAnswered) return;
+
+  teaAnswered = true;
+
+  const q = teaQuestions[teaQuestionIndex];
+  const buttons = document.querySelectorAll(".quiz-option");
+
+  buttons.forEach((btn, i) => {
+    btn.disabled = true;
+
+    if (i === q.answer) {
+      btn.classList.add("correct");
+    } else if (i === index) {
+      btn.classList.add("wrong");
+    }
+  });
+
+  const feedback = document.getElementById("quiz-feedback");
+
+  if (index === q.answer) {
+    teaScore++;
+    feedback.textContent = "✓ 回答正确！" + q.explanation;
+  } else {
+    feedback.textContent = "✗ 正确答案是：" +
+      q.options[q.answer] + "。" + q.explanation;
+  }
+
+  document.getElementById("quiz-score").textContent =
+    `SCORE: ${teaScore}`;
+
+  document.getElementById("quiz-next").disabled = false;
+
+  document.getElementById("quiz-next").textContent =
+    teaQuestionIndex === teaQuestions.length - 1
+      ? "查看结果 →"
+      : "下一题 →";
+}
+
+function nextTeaQuestion() {
+  if (!teaAnswered) return;
+
+  teaQuestionIndex++;
+
+  if (teaQuestionIndex < teaQuestions.length) {
+    renderTeaQuestion();
+  } else {
+    showTeaResult();
+  }
+}
+
+function showTeaResult() {
+  document.querySelector(".quiz-card").style.display = "none";
+  document.getElementById("quiz-result").style.display = "block";
+
+  document.getElementById("quiz-final-score").textContent =
+    `你答对了 ${teaScore} / ${teaQuestions.length} 道题！`;
+
+  let comment = "";
+
+  if (teaScore === 5) {
+    comment = "太棒了！你已经是一位茶文化小专家！";
+  } else if (teaScore >= 3) {
+    comment = "做得不错！你已经了解了不少东西方茶文化知识。";
+  } else {
+    comment = "继续探索吧！再逛一次展厅，也许会有新的发现。";
+  }
+
+  document.getElementById("quiz-comment").textContent = comment;
+}
+
+function restartTeaQuiz() {
+  teaQuestionIndex = 0;
+  teaScore = 0;
+
+  document.querySelector(".quiz-card").style.display = "block";
+  document.getElementById("quiz-result").style.display = "none";
+
+  renderTeaQuestion();
+}
+
+/* 页面初始化 */
+
+renderExhibits();
+renderTeaQuestion();
+</script>
+
+</body>
+</html>
